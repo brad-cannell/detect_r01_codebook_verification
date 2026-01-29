@@ -1,0 +1,160 @@
+---
+title: Explore Codebook Discrepancies
+author: Rachit Sabharwal
+format: typst
+---
+
+## Which data set contains the the flagged variables?
+
+02_medstar_subjects.csv/02_medstar_subjects.rds
+
+
+## Which variables were flagged?
+
+The flagged variables (alongside their _incorrect_ description) are:
+
+dt_cg_uneng
+: DETECT Item: Does the patient or older adult have poor personal hygiene (including soiled in urine or feces)?
+
+dt_cg_frust
+: DETECT Item: Is the patient or older adult inadequately clothed or wearing dirty, torn, or soiled clothing?
+
+dt_cg_anx
+: DETECT Item: Does the patient or older adult have unmet needs for assistance with eating, toileting, transferring, dressing, or bathing?
+
+dt_pt_isolated
+: DETECT Item: Does the patient or older adult appear depressed, anxious, or emotionally distressed for reasons other than their immediate medical condition?
+
+dt_pt_depress
+: DETECT Item: Does the patient or older adult appear to be hoarding or saving old medications?
+
+dt_pt_hygiene
+: DETECT Item: Does the patient or older adult have difficulties taking their prescribed medications as directed?
+
+dt_pt_clothes
+: DETECT Item: If caregiver is present, they appear to lack knowledge of the patient or older adult's medical needs
+
+dt_pt_med_diff
+: DETECT Item: If caregiver is present, they appear unengaged and inattentive in caring for the patient or older adult
+
+dt_pt_med_hoard
+: DETECT Item: If caregiver is present, they appear frustrated, tired, angry, or burdened by the patient or older adult
+
+## What are the correct labels?
+
+- **dt_cg_uneng**
+    - There are 4 possibilities - 
+        1. dt_cg_uneng_comp
+        : DETECT Item: If caregiver is present, they appear unengaged and inattentive 
+        in caring for the patient or older adult (ever completed?)
+        2. dt_cg_uneng_yes
+        : DETECT Item: If caregiver is present, they appear 
+        unengaged and inattentive in caring for the patient or 
+        older adult (ever answered yes?)
+        3. dt_cg_uneng_no
+        : DETECT Item: If caregiver is present, they appear 
+        unengaged and inattentive in caring for the patient or 
+        older adult (ever answered yes?)
+        4. dt_cg_uneng_uta
+        : DETECT Item: If caregiver is present, they appear 
+        unengaged and inattentive in caring for the patient or 
+        older adult (ever unable to assess?)
+
+- **dt_cg_frust**
+    - There are 4 possibilities - 
+        1. dt_cg_frust_comp
+        : DETECT Item: If caregiver is present, they appear 
+        frustrated, tired, angry, or burdened by the patient or 
+        older adult (ever completed?)
+        2. dt_cg_frust_yes
+        : DETECT Item: If caregiver is present, they appear 
+        frustrated, tired, angry, or burdened by the patient or 
+        older adult (ever answered yes?)
+        3. dt_cg_frust_no
+        : DETECT Item: If caregiver is present, they appear 
+        frustrated, tired, angry, or burdened by the patient or 
+        older adult (ever answered yes?)
+        4. dt_cg_frust_uta
+        : DETECT Item: If caregiver is present, they appear 
+        frustrated, tired, angry, or burdened by the patient or 
+        older adult (ever unable to assess?)
+
+- **dt_cg_anx**
+    - There are 4 possibilities - 
+        1. dt_cg_anx_comp
+        : DETECT Item: If caregiver is present, they appear 
+        overly concerned (e.g., anxious, hovering) (ever completed?)
+        2. dt_cg_anx_yes
+        : DETECT Item: If caregiver is present, they appear 
+        overly concerned (e.g., anxious, hovering) (ever answered yes?)
+        3. dt_cg_anx_no
+        : DETECT Item: If caregiver is present, they appear 
+        overly concerned (e.g., anxious, hovering) (ever answered yes?)
+        4. dt_cg_anx_uta
+        : DETECT Item: If caregiver is present, they appear 
+        overly concerned (e.g., anxious, hovering) (ever unable to assess?)
+
+- **dt_pt_isolated**
+    - There are 4 possibilities - 
+        1. dt_pt_isolated_comp
+        : DETECT Item: Is the patient or older adult isolated in 
+        the home? (ever completed?)
+        2. dt_pt_isolated_yes
+        : DETECT Item: Is the patient or older adult isolated in 
+        the home? (ever answered yes?)
+        3. dt_pt_isolated_no
+        : DETECT Item: Is the patient or older adult isolated in 
+        the home? (ever answered yes?)
+        4. dt_pt_isolated_uta
+        : DETECT Item: Is the patient or older adult isolated in 
+        the home? (ever unable to assess?)
+
+- **dt_pt_depress**
+    - There are 4 possibilities - 
+        1. dt_pt_depress_comp
+        : DETECT Item: Does the patient or older adult have 
+        poor personal hygiene (including soiled in urine or 
+        feces)? (ever completed?)
+        2. dt_pt_depress_yes
+        : DETECT Item: Does the patient or older adult have 
+        poor personal hygiene (including soiled in urine or 
+        feces)? (ever answered yes?)
+        3. dt_pt_depress_no
+        : DETECT Item: Does the patient or older adult have 
+        poor personal hygiene (including soiled in urine or 
+        feces)? (ever answered yes?)
+        4. dt_pt_depress_uta
+        : DETECT Item: Does the patient or older adult have 
+        poor personal hygiene (including soiled in urine or 
+        feces)? (ever unable to assess?)
+
+- **dt_pt_hygiene**
+    - There are 4 possibilities - 
+        1. dt_pt_hygiene_comp
+        : DETECT Item: Is the patient or older adult inadequately 
+        clothed or wearing dirty, torn, or soiled clothing? (ever completed?)
+        2. dt_pt_hygiene_yes
+        : DETECT Item: Is the patient or older adult inadequately 
+        clothed or wearing dirty, torn, or soiled clothing? (ever answered yes?)
+        3. dt_pt_hygiene_no
+        : DETECT Item: Is the patient or older adult inadequately 
+        clothed or wearing dirty, torn, or soiled clothing? (ever answered yes?)
+        4. dt_pt_hygiene_uta
+        : DETECT Item: Is the patient or older adult inadequately 
+        clothed or wearing dirty, torn, or soiled clothing? (ever unable to assess?)
+
+- **dt_pt_hygiene**
+    - There are 4 possibilities - 
+        1. dt_pt_hygiene_comp
+        : DETECT Item: Is the patient or older adult inadequately 
+        clothed or wearing dirty, torn, or soiled clothing? (ever completed?)
+        2. dt_pt_hygiene_yes
+        : DETECT Item: Is the patient or older adult inadequately 
+        clothed or wearing dirty, torn, or soiled clothing? (ever answered yes?)
+        3. dt_pt_hygiene_no
+        : DETECT Item: Is the patient or older adult inadequately 
+        clothed or wearing dirty, torn, or soiled clothing? (ever answered yes?)
+        4. dt_pt_hygiene_uta
+        : DETECT Item: Is the patient or older adult inadequately 
+        clothed or wearing dirty, torn, or soiled clothing? (ever unable to assess?)
+        
